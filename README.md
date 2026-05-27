@@ -294,19 +294,6 @@ Planned future enhancements:
 
 ---
 
-# 📞 Contact Information
-
-## GitHub
-:contentReference[oaicite:0]{index=0}
-
-## LinkedIn
-:contentReference[oaicite:1]{index=1}
-
-## Portfolio Website
-:contentReference[oaicite:2]{index=2}
-
----
-
 # 📄 License
 
 This project is fully developed, designed, and maintained by **Kavishka Malshaka**.
